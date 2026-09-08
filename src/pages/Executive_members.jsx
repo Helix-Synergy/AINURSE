@@ -29,7 +29,7 @@ const Executive_members = () => {
           Meet Our Distinguished Panel Members
         </h2>
         <p className="w-full md:w-2/3 text-sm md:text-base text-slate-600">
-Leading global nursing leaders, healthcare executives, and digital health strategists shaping the future of AI-powered nursing, clinical innovation, and patient-centered digital care at AINURSE-2026
+Leading global nursing leaders, healthcare executives, and digital health strategists shaping the future of AI-powered nursing, clinical innovation, and patient-centered digital care at AINURSE-2027
         </p>
       </div>
 

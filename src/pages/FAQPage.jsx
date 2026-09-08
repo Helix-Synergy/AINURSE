@@ -10,22 +10,22 @@ const faqLinks = {
 
 export const faqData = [
   {
-    question: "What is AINURSE-2026?",
+    question: "What is AINURSE-2027?",
     answer:
-      "AINURSE-2026, officially titled the “AI & Digital Nursing Forum”, is a premier international healthcare conference organized by Helix Conferences. The forum brings together global nursing leaders, clinicians, digital health experts, researchers, and healthcare innovators to advance AI-driven nursing practice, digital transformation, and patient-centered care.",
+      "AINURSE-2027, officially titled the “AI & Digital Nursing Forum”, is a premier international healthcare conference organized by Helix Conferences. The forum brings together global nursing leaders, clinicians, digital health experts, researchers, and healthcare innovators to advance AI-driven nursing practice, digital transformation, and patient-centered care.",
   },
   {
-    question: "When and where will AINURSE-2026 take place?",
+    question: "When and where will AINURSE-2027 take place?",
     answer:
-      "AINURSE-2026 will be held on November 19–20, 2026, in Dubai, UAE.",
+      "AINURSE-2027 will be held on Aug 23-24 | 2027, in Dubai, UAE.",
   },
   {
-    question: "What are the key highlights of AINURSE-2026?",
+    question: "What are the key highlights of AINURSE-2027?",
     answer:
       "Global keynote sessions, AI-powered nursing workshops, digital health innovation forums, clinical decision-support demonstrations, research presentations, panel discussions, hands-on technology sessions, professional networking, and digital nursing excellence recognition.",
   },
   {
-    question: "What topics and tracks are covered at AINURSE-2026?",
+    question: "What topics and tracks are covered at AINURSE-2027?",
     answer: (
       <>
         Explore the complete list of conference tracks here:{" "}
@@ -35,7 +35,7 @@ export const faqData = [
           rel="noopener noreferrer"
           className="text-blue-600 underline"
         >
-          AINURSE-2026 Tracks
+          AINURSE-2027 Tracks
         </a>
         .
       </>
@@ -87,14 +87,14 @@ export const faqData = [
       "Standard presentation slots are typically 15–20 minutes, including Q&A. Final presentation guidelines will be shared upon acceptance.",
   },
   {
-    question: "Who should attend AINURSE-2026?",
+    question: "Who should attend AINURSE-2027?",
     answer:
       "Registered nurses, nurse practitioners, nurse informaticists, clinical educators, healthcare IT professionals, digital health leaders, researchers, hospital administrators, policymakers, and students interested in AI and digital nursing.",
   },
   {
     question: "How many participants are expected?",
     answer:
-      "AINURSE-2026 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
+      "AINURSE-2027 is expected to host 150+ international participants, including speakers, delegates, exhibitors, and sponsors.",
   },
   {
     question: "Can I submit multiple abstracts?",

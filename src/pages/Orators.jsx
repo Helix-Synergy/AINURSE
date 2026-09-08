@@ -27,7 +27,7 @@ const Orators = () => {
           Meet Our Distinguished Orators
         </h2>
         <p className="w-full md:w-2/3 text-sm md:text-base text-slate-600">
-International nursing professionals, healthcare innovators, and technology leaders advancing AI integration, digital transformation, and smart nursing practices at AINURSE-2026.
+International nursing professionals, healthcare innovators, and technology leaders advancing AI integration, digital transformation, and smart nursing practices at AINURSE-2027.
         </p>
       </div>
 

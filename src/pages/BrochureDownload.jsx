@@ -48,8 +48,8 @@ const BrochureDownload = () => {
     // Trigger brochure download immediately or as a fallback
     const triggerDownload = () => {
       const link = document.createElement("a");
-      link.href = "/AINURSE (1).pdf";
-      link.setAttribute("download", "AINURSE (1).pdf");
+      link.href = "/AINURSE 2027.pdf";
+      link.setAttribute("download", "AINURSE 2027.pdf");
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
