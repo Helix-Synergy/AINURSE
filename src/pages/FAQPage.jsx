@@ -12,7 +12,7 @@ export const faqData = [
   {
     question: "What is AINURSE-2027?",
     answer:
-      "AINURSE-2027, officially titled the “AI & Digital Nursing Forum”, is a premier international healthcare conference organized by Helix Conferences. The forum brings together global nursing leaders, clinicians, digital health experts, researchers, and healthcare innovators to advance AI-driven nursing practice, digital transformation, and patient-centered care.",
+      "AINURSE-2027, officially titled the “AI in Nursing Practice & Leadership Forum”, is a premier international healthcare conference organized by Helix Conferences. The forum brings together global nursing leaders, clinicians, digital health experts, researchers, and healthcare innovators to advance AI-driven nursing practice, digital transformation, and patient-centered care.",
   },
   {
     question: "When and where will AINURSE-2027 take place?",

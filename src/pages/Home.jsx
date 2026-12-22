@@ -27,7 +27,7 @@ const Home = () => {
           </div>
 
           <h1 className="text-3xl md:text-6xl my-4 w-full md:w-[90vw] text-white">
-AI & Digital Nursing Forum         </h1>
+AI in Nursing Practice & Leadership Forum         </h1>
 
           <p className="text-2xl md:text-5xl text-accent">
     AINURSE-2027
