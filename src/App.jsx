@@ -6,8 +6,6 @@ import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import QuickLinks from "./components/ui/QuickLinks";
 import ScrollToTop from "./components/ScrollToTop";
-import EpmTemplate from "./components/epms/EpmTemplate";
-import OratorDetails from "./components/orators/OratorsDetails";
 import Venue from "./pages/Venue"
 
 // Pages (eagerly loaded)
@@ -19,7 +17,6 @@ import AboutOralMed from "./pages/About";
 import ContactForm from "./pages/Contact";
 import RotatingLogos from "./pages/RotatingLogos";
 import AbstractSubmission from "./pages/AbstractSubmission";
-import BrochureDownload from "./pages/BrochureDownload";
 import FAQPage from "./pages/FAQPage";
 import ExecutiveMembers from "./pages/Executive_members";
 import banner from "./assets/banner.webp"
