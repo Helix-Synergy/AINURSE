@@ -17,7 +17,6 @@ const ChatbotWidget = () => {
   const [isFormSubmitted, setIsFormSubmitted] = useState(false);
   const videoRef = React.useRef(null);
 
-  const [isMuted, setIsMuted] = useState(true);
 
   React.useEffect(() => {
     const handleInteraction = () => {
