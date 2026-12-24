@@ -122,8 +122,7 @@ export default EventSchedule;
 
 // import React, { useState, useEffect } from "react";
 // import ScheduleData from "./ScheduleData";
-// import { Link } from "react-router-dom";
-
+// 
 // const EventSchedule = ({ height, name, link }) => {
 //   const [plan1, setPlan1] = useState([]);
 //   const [plan2, setPlan2] = useState([]);
