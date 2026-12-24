@@ -17,6 +17,7 @@ import AboutOralMed from "./pages/About";
 import ContactForm from "./pages/Contact";
 import RotatingLogos from "./pages/RotatingLogos";
 import AbstractSubmission from "./pages/AbstractSubmission";
+import BrochureDownload from "./pages/BrochureDownload";
 import FAQPage from "./pages/FAQPage";
 import ExecutiveMembers from "./pages/Executive_members";
 import banner from "./assets/banner.webp"
