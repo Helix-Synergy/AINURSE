@@ -2,7 +2,6 @@ import React, { Suspense } from "react";
 import { MapPin } from "lucide-react";
 import { banner_style } from "../Styles/styles";
 import VenueMap from "../components/ui/VenueMap";
-import venue from "../assets/Images1/venue1.webp"
 const Venue = () => {
   return (
     <section className="w-full  mx-auto justify-center items-center text-center">
